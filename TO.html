@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimalist To Do List</title>
+  <link rel="stylesheet" href="TO.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h2>📝 Get it Done!</h2>
+      <button id="toggleTheme">🌙</button>
+    </div>
+
+    <ul class="todo-list">
+      <li>
+        <input type="checkbox" id="task1">
+        <label for="task1">Belajar HTML & CSS</label>
+      </li>
+      <li>
+        <input type="checkbox" id="task2">
+        <label for="task2">Bikin To Do List statis</label>
+      </li>
+      <li>
+        <input type="checkbox" id="task3">
+        <label for="task3">Coba Live Server di VS Code</label>
+      </li>
+      <li>
+        <input type="checkbox" id="task4">
+        <label for="task4">Eksperimen dengan Dark Mode</label>
+      </li>
+       <li>
+        <input type="checkbox" id="task5">
+        <label for="task5">Setoran Juz 29</label>
+      </li>
+        <li>
+            <input type="checkbox" id="task6">
+            <label for="task6">Berbagi</label>
+        </li>
+        <li>
+            <input type="checkbox" id="task7">
+            <label for="task7">Healing</label>
+        </li>
+        <li>
+            <input type="checkbox" id="task8">
+            <label for="task8">Almatsurat</label>
+        </li>
+        <li>
+            <input type="checkbox" id="task9">
+            <label for="task9">Puasa</label>
+        </li>
+        <li>
+            <input type="checkbox" id="task10">
+            <label for="task10">Menyelesaikan Tugas</label>
+        </li>
+    </ul>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById("toggleTheme");
+    const body = document.body;
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("dark");
+      if (body.classList.contains("dark")) {
+        toggleBtn.textContent = "☀️";
+      } else {
+        toggleBtn.textContent = "🌙";
+      }
+    });
+  </script>
+</body>
+</html>
